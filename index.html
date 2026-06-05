@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ulft</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Roboto',sans-serif;
+}
+
+header{
+    background-image:url('images/ulft-header.jpg');
+    background-size:cover;
+    background-position:center;
+    height:250px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+header h1{
+    color:white;
+    text-shadow:2px 2px 5px black;
+    font-size:2rem;
+}
+
+main{
+    display:grid;
+    grid-template-columns:1fr;
+}
+
+.left{
+    background:#f0f0f0;
+    padding:20px;
+}
+
+.left ul{
+    margin-left:20px;
+}
+
+.right{
+    background:#dbeeff;
+    padding:20px;
+}
+
+.article-box{
+    display:flex;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.article-box article{
+    flex:1;
+}
+
+.article-box img{
+    width:120px;
+    height:auto;
+    border-radius:5px;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@media screen and (min-width:768px){
+
+    main{
+        grid-template-columns:repeat(11,1fr);
+    }
+
+    .left{
+        grid-column:span 2;
+    }
+
+    .right{
+        grid-column:span 9;
+    }
+
+    header h1{
+        font-size:3rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Ulft</h1>
+</header>
+
+<main>
+
+<section class="left">
+    <h2>Feitjes over Ulft</h2>
+    <ul>
+        <li>Ulft ligt in Gelderland.</li>
+        <li>Ulft behoort tot de gemeente Oude IJsselstreek.</li>
+        <li>Ulft heeft ongeveer 10.500 inwoners.</li>
+        <li>Ulft heeft een rijke geschiedenis in de ijzerindustrie.</li>
+        <li>De Oude IJssel stroomt langs het dorp.</li>
+    </ul>
+</section>
+
+<section class="right">
+
+    <div class="article-box">
+
+        <article>
+            <h2>DRU Industriepark</h2>
+
+            <p>
+                Het DRU Industriepark is de bekendste toeristische trekpleister
+                van Ulft. Het voormalige terrein van de DRU-ijzergieterij is
+                tegenwoordig een cultureel centrum met theater, bibliotheek,
+                evenementen en horeca. De historische fabrieksgebouwen zijn
+                behouden gebleven en hebben een nieuwe functie gekregen.
+            </p>
+
+        </article>
+
+        <img src="images/Ulft_Fabriek.jpeg" alt="DRU Industriepark">
+
+    </div>
+
+    <div class="article-box">
+
+        <article>
+            <h2>De Oude IJssel</h2>
+
+            <p>
+                De Oude IJssel speelt een belangrijke rol in de geschiedenis van
+                Ulft. Langs de rivier kun je wandelen en fietsen. De rivier was
+                vroeger essentieel voor de ontwikkeling van de ijzerindustrie
+                in de Achterhoek.
+            </p>
+
+        </article>
+
+        <img src="images/Ulft_Water.jpeg" alt="Oude IJssel">
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 - Ulft Website</p>
+</footer>
+
+</body>
+</html>
